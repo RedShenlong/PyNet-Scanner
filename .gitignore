@@ -1,0 +1,4 @@
+# Informes generados por el escaner
+reportes/
+*.pyc
+__pycache__/
